@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<index version="1" name="Wizd Digital">
+  <category name="Multitrack Show">
+    <reapack name="multitrack_show.lua" type="script" desc="Multitrack Show">
+      <version name="0.0.1" author="Wizd Digital" time="2026-12-13T12:19:25Z">
+        <changelog>- Primeira versão do Multitrack Show: shows com blocos de músicas a partir das regions do projeto, salvos ao lado do `.rpp`.
+- Dentro do bloco as músicas emendam direto; no fim do bloco o transporte para com o cursor no bloco seguinte.
+- Clique numa música para pôr o cursor nela, ou, tocando, para marcá-la como PRÓXIMA.
+- PARAR NO FIM (tecla F) para no fim da música atual, uma vez; "Parar depois desta" deixa a parada salva na música.
+- Tempo atual e total do show e de cada bloco, blocos recolhíveis e painel inferior para o docker de baixo.
+- COMPARTILHAR e IMPORTAR: leve um show, um bloco, uma música ou o projeto inteiro para outro computador, com áudios, automações e efeitos.
+- Aviso de versão nova: quando sair uma versão, o Multitrack Show mostra "Nova versão x.y.z" com ATUALIZAR, que abre o ReaPack.</changelog>
+        <source file="assets/fonts/Manrope-Bold.ttf">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/assets/fonts/Manrope-Bold.ttf</source>
+        <source file="assets/fonts/Manrope-ExtraBold.ttf">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/assets/fonts/Manrope-ExtraBold.ttf</source>
+        <source file="assets/fonts/Manrope-Medium.ttf">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/assets/fonts/Manrope-Medium.ttf</source>
+        <source file="assets/fonts/OFL.txt">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/assets/fonts/OFL.txt</source>
+        <source file="lib/MTS_App.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_App.lua</source>
+        <source file="lib/MTS_Engine.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Engine.lua</source>
+        <source file="lib/MTS_Json.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Json.lua</source>
+        <source file="lib/MTS_License.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_License.lua</source>
+        <source file="lib/MTS_LicenseKey.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_LicenseKey.lua</source>
+        <source file="lib/MTS_Package.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Package.lua</source>
+        <source file="lib/MTS_ShareRun.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_ShareRun.lua</source>
+        <source file="lib/MTS_Show.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Show.lua</source>
+        <source file="lib/MTS_ShowStore.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_ShowStore.lua</source>
+        <source file="lib/MTS_Theme.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Theme.lua</source>
+        <source file="lib/MTS_Update.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_Update.lua</source>
+        <source file="lib/MTS_View.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/lib/MTS_View.lua</source>
+        <source main="main" file="multitrack_show.lua">https://raw.githubusercontent.com/wizd-digital/multitrack-show-reapack/v0.0.1/package/multitrack_show.lua</source>
+      </version>
+    </reapack>
+  </category>
+</index>
