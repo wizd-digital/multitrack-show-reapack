@@ -22,7 +22,7 @@ No REAPER: **Extensions → ReaPack → Browse packages…**, procure cada uma, 
 
 3. Abra **Extensions → ReaPack → Browse packages…**, digite **Multitrack Show** no filtro, clique com o botão direito em **Multitrack Show** → **Install** e depois em **Apply**.
 
-O ReaPack instala o script em `Scripts/Wizd Digital/Multitrack Show/` e já cadastra a action `multitrack_show.lua` na lista de ações (**Actions → Show action list…**). Dê a ela um atalho.
+O ReaPack instala o script em `Scripts/Multitrack Show/Multitrack Show/` e já cadastra a action `multitrack_show.lua` na lista de ações (**Actions → Show action list…**). Dê a ela um atalho.
 
 Na primeira vez, o Multitrack Show abre na tela **LICENÇA**, com o código desta máquina para pedir a chave.
 
